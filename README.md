@@ -61,9 +61,11 @@ O script de criação dessas tabelas está disponível em:
 
 `src/main/resources/mysql/schema.sql`
 
-## Protótipo no Figma
+## Abrir o Velary 2.0 no localhost
 
-As telas e o fluxo visual do projeto estão disponíveis no [protótipo do VELARY no Figma](https://www.figma.com/design/xauKOoD4ZFX3WgJihZxNZX/Velary?node-id=112-736&t=X6f1brm5olJO1IKK-1).
+Com o Apache do XAMPP iniciado, acesse [Abrir o Velary 2.0](http://localhost/Velary_2_0_COMPLETO/Velary_2_0_COMPLETO/web/index.php). O endereço aponta para a pasta do projeto dentro de `C:\xampp\htdocs`.
+
+Para usar os recursos ligados ao banco, inicie também o MySQL e siga o [guia de integração local](Velary_2_0_COMPLETO/INTEGRACAO-LOCAL-PRIMEIROS-PASSOS.md). O endereço `localhost` funciona somente no computador onde o XAMPP está rodando.
 
 ## Como executar o site
 
