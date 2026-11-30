@@ -2,34 +2,10 @@
 
 O diagrama apresenta as principais funções percebidas pelas pessoas que usam o sistema e pela equipe responsável pelos conteúdos.
 
-```mermaid
-flowchart LR
-    visitante["Visitante"]
-    usuaria["Usuária cadastrada"]
-    equipe["Equipe responsável pelo conteúdo"]
-
-    subgraph sistema["Sistema Velary"]
-        consultar([Consultar conteúdo educativo])
-        criarConta([Criar conta])
-        acessar([Acessar conta])
-        perfil([Manter perfil de saúde])
-        ciclo([Registrar e consultar ciclo menstrual])
-        sintomas([Registrar e consultar sintomas])
-        humor([Registrar e consultar humor])
-        diario([Registrar e consultar diário emocional])
-        organizar([Organizar conteúdo educativo])
-    end
-
-    visitante --> consultar
-    visitante --> criarConta
-    usuaria --> consultar
-    usuaria --> acessar
-    usuaria --> perfil
-    usuaria --> ciclo
-    usuaria --> sintomas
-    usuaria --> humor
-    usuaria --> diario
-    equipe --> organizar
+ organizar
 ```
 
+
+
 Os casos de uso descrevem objetivos do sistema. Eles não especificam como cada função é implementada.
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d5c7cc00-a13a-4fd1-9447-66c41ffbf524" />
