@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="t d">
+  <title id="t">Símbolo Velary</title>
+  <desc id="d">Flor delicada com folhas e um movimento em espiral, em rosa e dourado.</desc>
+  <defs>
+    <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6a6c3"/><stop offset=".55" stop-color="#e45c94"/><stop offset="1" stop-color="#a92d62"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5d28a"/><stop offset="1" stop-color="#b98138"/></linearGradient>
+  </defs>
+  <g fill="url(#petal)" stroke="#a93265" stroke-width="1.4" stroke-linejoin="round">
+    <path d="M60 10C76 29 76 45 60 58C44 45 44 29 60 10Z"/>
+    <path d="M60 21C38 23 27 35 31 54C48 57 59 46 60 21Z"/>
+    <path d="M60 21C82 23 93 35 89 54C72 57 61 46 60 21Z"/>
+    <path d="M43 42C24 42 14 52 17 68C34 73 47 63 43 42Z"/>
+    <path d="M77 42C96 42 106 52 103 68C86 73 73 63 77 42Z"/>
+    <path d="M57 40C47 52 48 68 60 78C72 68 73 52 63 40Z"/>
+  </g>
+  <path d="M60 72C59 86 73 88 72 99C71 109 56 111 50 101C46 94 50 86 58 86C65 86 67 94 62 97" fill="none" stroke="url(#gold)" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M59 80C48 77 37 82 31 91C43 96 54 94 61 86" fill="none" stroke="#c85a84" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M64 79C75 74 88 77 96 86C84 93 73 91 64 84" fill="none" stroke="#c85a84" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M60 59C60 67 61 74 60 82" stroke="url(#gold)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>

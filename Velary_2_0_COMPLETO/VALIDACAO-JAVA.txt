@@ -1,0 +1,3 @@
+Java: compilação sintática concluída com javac --release 17 no ambiente de construção.
+A conexão JDBC ao MySQL e a autenticação Bcrypt dependem das dependências Maven e da configuração local no IntelliJ/Windows.
+Maven não foi executado neste ambiente; o POM preserva MySQL Connector/J 9.1.0 e jbcrypt 0.4.

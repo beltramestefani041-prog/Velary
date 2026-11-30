@@ -1,0 +1,39 @@
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/parceiro.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/privacidade.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/home.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/gravidez-acompanhamento.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/includes/app.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/consultas.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/cadastro.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/primeiro-ciclo.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/temas.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/maturidade.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/videos.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/endometriose.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/vida-sexual.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/perfil.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/noticias.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/teste_conexao.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/gestacao.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/tentantes.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/saude-integral.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/menopausa.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/corpo.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/atendimento.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/acompanhamento.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/assistente.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/index.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/prevencao.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/premium.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/sair.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/config/database.local.example.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/config/database.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/sop.php
+No syntax errors detected in /mnt/data/Velary_2_0_COMPLETO/web/saude.php
+
+Resumo adicional:
+- 32 arquivos PHP passaram em php -l.
+- Scripts JavaScript externos passaram em node --check.
+- JavaScript inline dos novos módulos corpo.php, prevencao.php e gravidez-acompanhamento.php passou em node --check.
+- Referências locais a imagens foram conferidas; as ilustrações SVG adicionadas estão presentes.
+- Não houve conexão ao MySQL local da estudante, execução da migração SQL ou teste de persistência real nesta máquina.

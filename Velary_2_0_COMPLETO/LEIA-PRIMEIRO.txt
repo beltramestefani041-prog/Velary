@@ -1,0 +1,15 @@
+VELARY 2.0 — LEIA ANTES DE INSTALAR
+
+1) O MySQL que deve ficar ligado é o serviço Windows MySQL80 (porta 3306).
+2) No XAMPP, ligue somente o Apache. NÃO clique em Start no MySQL do XAMPP.
+3) Copie o conteúdo de web/ para C:\xampp\htdocs\Velary_2_0\.
+4) Copie web/config/database.local.example.php para database.local.php e preencha a senha do MySQL apenas no seu computador.
+5) No Workbench, selecione velary e execute database/02_adicionar_fase_vida.sql uma vez.
+6) Não execute o script 01 de vínculo novamente: a conferência do seu banco já mostrou as colunas Chave e FKs.
+7) Não execute BACKUP_VELARY_ESTRUTURA.sql nem scripts do laboratório no banco principal.
+8) Abra http://localhost/Velary_2_0/teste_conexao.php.
+9) Depois abra http://localhost/Velary_2_0/cadastro.php?criar=1 e crie uma conta fictícia.
+
+Nunca envie sua senha do MySQL pelo chat. Nunca use senha real de conta pessoal nos testes.
+
+Veja README-ENTREGA.md para a integração com Java no IntelliJ e roteiro de validação.

@@ -1,0 +1,558 @@
+/* Velary 2.0 — identidade visual mobile-first, glassmorphism claro */
+:root {
+  --v-glass-rose: #f4a9c4;
+  --v-glass-pink: #e66d9f;
+  --v-glass-hot: #cc3d7b;
+  --v-glass-wine: #762748;
+  --v-glass-deep: #5e2943;
+  --v-glass-ink: #493741;
+  --v-glass-muted: #836c79;
+  --v-glass-line: rgba(226, 160, 188, .38);
+  --v-glass-surface: rgba(255, 255, 255, .68);
+  --v-glass-surface-strong: rgba(255, 255, 255, .84);
+  --v-glass-shadow: 0 18px 48px rgba(136, 54, 91, .10), inset 0 1px 0 rgba(255,255,255,.82);
+  --v-glass-radius: 25px;
+}
+
+html { scroll-behavior: smooth; }
+body.pagina-inicial-velary,
+body.acompanhamento,
+body.pagina-tema,
+body.velary-report-page {
+  background:
+    radial-gradient(circle at 8% 4%, rgba(255, 215, 230, .62), transparent 27rem),
+    radial-gradient(circle at 94% 20%, rgba(251, 226, 237, .72), transparent 24rem),
+    linear-gradient(180deg, #fff8fb 0%, #fffdfd 52%, #fff5f9 100%);
+  color: var(--v-glass-ink);
+}
+
+/* Símbolo floral original do Velary aplicado ao wordmark em todas as telas. */
+.pagina-inicial-velary .logo-wordmark::before,
+.acompanhamento .marca::before,
+.pagina-tema .tema-marca::before {
+  content: "";
+  display: inline-block;
+  width: 1.12em;
+  height: 1.12em;
+  margin-right: .24em;
+  vertical-align: -.19em;
+  background: url("../img/velary-symbol.svg") center / contain no-repeat;
+  filter: drop-shadow(0 3px 5px rgba(190, 66, 117, .12));
+}
+.velary-report-page .report-brand .brand-flower {
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(226,160,188,.45);
+  background: rgba(255,255,255,.72) url("../img/velary-symbol.svg") center / 29px 29px no-repeat;
+  font-size: 0;
+  box-shadow: 0 5px 13px rgba(138,48,87,.08);
+}
+
+/* Topo: marca, navegação e botões sem quebra desordenada */
+.pagina-inicial-velary .cabecalho,
+.acompanhamento .barra-app,
+.pagina-tema .tema-cabecalho,
+.velary-report-page .report-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 252, 254, .78);
+  border-bottom: 1px solid rgba(231, 190, 207, .58);
+  box-shadow: 0 8px 28px rgba(112, 50, 79, .055);
+  backdrop-filter: blur(22px) saturate(145%);
+  -webkit-backdrop-filter: blur(22px) saturate(145%);
+}
+.pagina-inicial-velary .cabecalho-interno {
+  width: min(100% - 44px, 1240px);
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 17px;
+  flex-wrap: nowrap;
+  padding-block: 10px;
+}
+.pagina-inicial-velary .logo-wordmark,
+.acompanhamento .marca,
+.pagina-tema .tema-marca,
+.velary-report-page .report-brand {
+  color: var(--v-glass-wine) !important;
+  font-family: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  font-weight: 700;
+  letter-spacing: .015em;
+  text-decoration: none;
+}
+.pagina-inicial-velary .logo-wordmark { font-size: 2rem; }
+.pagina-inicial-velary .logo-perfil-grupo { gap: 10px; }
+.pagina-inicial-velary .velary-primary-nav { min-width: 0; flex: 1 1 auto; }
+.pagina-inicial-velary .menu {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  overflow: visible;
+  list-style: none;
+}
+.pagina-inicial-velary .menu > li { flex: 0 0 auto; }
+.pagina-inicial-velary .menu > li > a,
+.pagina-inicial-velary .menu-dropdown__toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #6d4a5b;
+  font: 800 .83rem "Nunito Sans", sans-serif;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background .18s ease, color .18s ease, transform .18s ease;
+}
+.pagina-inicial-velary .menu > li > a:hover,
+.pagina-inicial-velary .menu-dropdown__toggle:hover,
+.pagina-inicial-velary .menu > li > a[aria-current="page"] {
+  background: rgba(244, 210, 224, .62);
+  color: var(--v-glass-wine);
+}
+.pagina-inicial-velary .menu-dropdown__panel {
+  border: 1px solid var(--v-glass-line);
+  border-radius: 19px;
+  background: rgba(255, 252, 254, .94);
+  box-shadow: var(--v-glass-shadow);
+  backdrop-filter: blur(22px);
+}
+.pagina-inicial-velary .menu-dropdown__panel a {
+  display: block;
+  padding: 10px 16px;
+  border-radius: 10px;
+  color: var(--v-glass-deep);
+  font-size: .88rem;
+  text-decoration: none;
+}
+.pagina-inicial-velary .menu-dropdown__panel a:hover { background: #fff0f6; }
+.pagina-inicial-velary .botao-menu,
+.pagina-inicial-velary .botao-principal,
+.pagina-inicial-velary .velary-header-cta {
+  min-height: 44px;
+  border: 1px solid rgba(255,255,255,.54);
+  border-radius: 999px;
+  background: linear-gradient(135deg, #e9689b, #bd326c);
+  box-shadow: 0 9px 22px rgba(185, 54, 109, .18), inset 0 1px 0 rgba(255,255,255,.35);
+  color: #fff;
+  font-weight: 900;
+  text-decoration: none;
+}
+.pagina-inicial-velary .botao-secundario {
+  min-height: 44px;
+  border: 1px solid rgba(196, 93, 135, .34);
+  border-radius: 999px;
+  background: rgba(255,255,255,.66);
+  color: var(--v-glass-wine);
+  backdrop-filter: blur(14px);
+}
+.acompanhamento .barra-app,
+.pagina-tema .tema-cabecalho,
+.velary-report-page .report-header { padding: .7rem clamp(.9rem, 4vw, 2.8rem); }
+.acompanhamento .barra-app nav,
+.pagina-tema .tema-nav,
+.velary-report-page .report-header nav { gap: .3rem; }
+.acompanhamento .barra-app nav a,
+.pagina-tema .tema-nav a,
+.velary-report-page .report-header nav a {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 999px;
+  color: #6d4a5b;
+  font-size: .84rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+.acompanhamento .barra-app nav a:hover,
+.pagina-tema .tema-nav a:hover,
+.velary-report-page .report-header nav a:hover { background: rgba(244,210,224,.65); color: var(--v-glass-wine); }
+
+/* Cards de vidro — sempre claros, sem superfícies escuras */
+.pagina-inicial-velary .hero-painel,
+.pagina-inicial-velary .jornada-painel,
+.pagina-inicial-velary .jornada-acao,
+.pagina-inicial-velary .tema-essencial,
+.pagina-inicial-velary .cartao-tema,
+.pagina-inicial-velary .cartao-conteudo,
+.pagina-inicial-velary .sobre,
+.acompanhamento .painel,
+.acompanhamento .cabecalho-app,
+.pagina-tema .hero-banner,
+.pagina-tema .card-ferramenta,
+.pagina-tema .secao-guia,
+.pagina-tema .card-dica,
+.pagina-tema .jogo-mitos,
+.pagina-tema .avatar-preview,
+.pagina-tema .ranking-lista li,
+.velary-report-page .filter-card,
+.velary-report-page .report-document {
+  border: 1px solid var(--v-glass-line) !important;
+  border-radius: var(--v-glass-radius) !important;
+  background: var(--v-glass-surface) !important;
+  box-shadow: var(--v-glass-shadow) !important;
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+}
+.pagina-inicial-velary .hero-painel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.16fr) minmax(220px, .84fr);
+  align-items: center;
+  gap: clamp(15px, 3vw, 34px);
+  padding: clamp(22px, 4vw, 52px);
+  background:
+    radial-gradient(circle at 82% 23%, rgba(255, 211, 228, .72), transparent 17rem),
+    linear-gradient(135deg, rgba(255,255,255,.86), rgba(255,239,246,.70)) !important;
+}
+.pagina-inicial-velary .hero h1 { color: var(--v-glass-wine); font-family: "Playfair Display", Georgia, serif; }
+.pagina-inicial-velary .hero h1 span { color: var(--v-glass-hot); }
+.pagina-inicial-velary .hero-descricao { color: var(--v-glass-muted); max-width: 640px; }
+.pagina-inicial-velary .hero-illustration {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 300px;
+  isolation: isolate;
+}
+.pagina-inicial-velary .hero-illustration::before {
+  content: "";
+  position: absolute;
+  width: min(85%, 310px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, rgba(255,255,255,.9), rgba(249,203,222,.64) 65%, rgba(230,120,164,.12));
+  filter: blur(2px);
+  z-index: -1;
+}
+.pagina-inicial-velary .hero-illustration img {
+  display: block;
+  width: min(100%, 310px);
+  height: clamp(250px, 33vw, 410px);
+  object-fit: contain;
+  filter: drop-shadow(0 15px 24px rgba(128, 48, 82, .16));
+}
+.pagina-inicial-velary .hero-glass-note {
+  position: absolute;
+  right: 0;
+  bottom: 8px;
+  display: grid;
+  gap: 1px;
+  padding: 10px 15px;
+  border: 1px solid rgba(255,255,255,.88);
+  border-radius: 18px;
+  background: rgba(255,255,255,.68);
+  box-shadow: 0 10px 25px rgba(126,50,84,.10);
+  backdrop-filter: blur(18px);
+  color: var(--v-glass-wine);
+}
+.pagina-inicial-velary .hero-glass-note small { color: var(--v-glass-muted); }
+.pagina-inicial-velary .hero-trust { color: var(--v-glass-muted); }
+.pagina-inicial-velary .jornada-painel { padding: clamp(18px, 3vw, 34px); }
+.pagina-inicial-velary .jornada-acao,
+.pagina-inicial-velary .tema-essencial,
+.pagina-inicial-velary .cartao-tema,
+.pagina-inicial-velary .cartao-conteudo {
+  background: linear-gradient(145deg, rgba(255,255,255,.83), rgba(255,241,247,.60)) !important;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.pagina-inicial-velary .jornada-acao:hover,
+.pagina-inicial-velary .tema-essencial:hover,
+.pagina-inicial-velary .cartao-tema:hover,
+.pagina-inicial-velary .cartao-conteudo:hover {
+  transform: translateY(-3px);
+  border-color: rgba(211, 106, 151, .58) !important;
+  box-shadow: 0 20px 38px rgba(126,50,84,.12) !important;
+}
+.pagina-inicial-velary .jornada-topo h2,
+.pagina-inicial-velary .sobre h2 { color: var(--v-glass-wine); font-family: "Playfair Display", Georgia, serif; }
+.pagina-inicial-velary .jornada-acao strong,
+.pagina-inicial-velary .tema-essencial strong,
+.pagina-inicial-velary .cartao-tema h3,
+.pagina-inicial-velary .cartao-conteudo h3 { color: var(--v-glass-wine); }
+.pagina-inicial-velary .icone-tema,
+.pagina-inicial-velary .jornada-icone { color: var(--v-glass-hot); }
+
+/* Acompanhamento: cartões claros e campos com toque de aplicativo */
+.acompanhamento .conteudo-app { width: min(100% - 28px, 900px); margin: 1.5rem auto 6rem; }
+.acompanhamento .cabecalho-app {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 132px;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 1rem;
+  padding: clamp(18px, 3vw, 28px);
+  background: linear-gradient(135deg, rgba(255,255,255,.84), rgba(255,231,241,.72)) !important;
+  overflow: hidden;
+}
+.acompanhamento .cabecalho-app h1 { color: var(--v-glass-wine); font-family: "Playfair Display", Georgia, serif; }
+.acompanhamento .cabecalho-app__avatar { width: 100%; max-height: 190px; object-fit: contain; object-position: bottom; filter: drop-shadow(0 8px 14px rgba(130,50,83,.14)); }
+.acompanhamento .painel { background: rgba(255,255,255,.72) !important; }
+.acompanhamento .painel h2,
+.acompanhamento .painel h3 { color: var(--v-glass-wine); }
+.acompanhamento .formulario input,
+.acompanhamento .formulario select,
+.acompanhamento .formulario textarea {
+  border: 1px solid rgba(221,169,191,.72);
+  border-radius: 15px;
+  background: rgba(255,255,255,.82);
+  box-shadow: inset 0 1px 2px rgba(110,45,75,.025);
+}
+.acompanhamento .botao,
+.pagina-tema .btn-salvar,
+.pagina-tema .jogo-acao,
+.velary-report-page .button-primary {
+  border: 1px solid rgba(255,255,255,.55);
+  border-radius: 999px;
+  background: linear-gradient(125deg, #ee83aa, #c53b78);
+  box-shadow: 0 9px 22px rgba(176,52,103,.16), inset 0 1px 0 rgba(255,255,255,.34);
+  color: #fff;
+}
+.acompanhamento .backend-alert.ok { background: rgba(238,248,242,.86); border-color: #c8e5d1; }
+.acompanhamento .aviso-privacidade { border: 1px solid rgba(227,188,205,.7); border-radius: 16px; background: rgba(255,255,255,.6); padding: 12px 15px; }
+.acompanhamento .cartao-ciclo { min-height: 160px; }
+
+/* Primeira menstruação: cards maiores, conteúdo leve e mascote acolhedora */
+.pagina-tema .tema-cabecalho-interno { width: min(100% - 28px, 980px); min-height: 62px; }
+.pagina-tema .tema-marca { font-size: 1.75rem; }
+.pagina-tema .container { width: min(100% - 28px, 980px); max-width: 980px; }
+.pagina-tema .hero-banner {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(160px,260px);
+  align-items: center;
+  gap: 14px;
+  padding: clamp(16px,3vw,28px);
+  margin: 18px auto 22px;
+  background: linear-gradient(135deg, rgba(255,255,255,.86), rgba(255,232,241,.74)) !important;
+}
+.pagina-tema .hero-banner h1 { color: var(--v-glass-wine); font: 700 clamp(2rem,5vw,3rem)/1.08 "Playfair Display", Georgia, serif; }
+.pagina-tema .hero-banner p { color: var(--v-glass-muted); }
+.pagina-tema .hero-img { width: 100%; max-height: 310px; object-fit: contain; border: 0; filter: drop-shadow(0 12px 18px rgba(126,46,79,.14)); }
+.pagina-tema .dica-instrucao { color: var(--v-glass-hot); }
+.pagina-tema .interativo-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
+.pagina-tema .card-ferramenta,
+.pagina-tema .secao-guia { padding: clamp(16px, 2.5vw, 24px); }
+.pagina-tema .card-ferramenta h2,
+.pagina-tema .secao-guia h2,
+.pagina-tema .card-dica h3,
+.pagina-tema .jogo-intro-texto h3,
+.pagina-tema .avatar-card h3,
+.pagina-tema .ranking-card h3 { color: var(--v-glass-wine); font-family: "Playfair Display", Georgia, serif; }
+.pagina-tema .form-group input,
+.pagina-tema .form-group textarea,
+.pagina-tema .form-group select,
+.pagina-tema .grade-controles-avatar select {
+  min-height: 46px;
+  border: 1px solid rgba(221,169,191,.72);
+  border-radius: 14px;
+  background: rgba(255,255,255,.82);
+  color: var(--v-glass-ink);
+}
+.pagina-tema .grid-dicas { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
+.pagina-tema .card-dica { background: rgba(255,255,255,.58); padding: 16px; }
+.pagina-tema .card-dica img { border-radius: 17px; background: rgba(255,255,255,.58); }
+.pagina-tema .jogo-mitos { background: linear-gradient(145deg, rgba(255,255,255,.86), rgba(255,239,246,.74)); }
+.pagina-tema .jogo-opcoes button { border-color: rgba(203,72,126,.4); border-radius: 15px; background: rgba(255,255,255,.84); color: var(--v-glass-wine); }
+.pagina-tema .jogo-opcoes button[data-resposta="Verdade"] { background: linear-gradient(125deg,#ed85aa,#c43a77); color: #fff; }
+.pagina-tema .avatar-preview {
+  position: static;
+  padding: 16px;
+  background: radial-gradient(circle at 50% 12%, rgba(255,221,234,.9), rgba(255,255,255,.76) 70%) !important;
+}
+.pagina-tema .avatar-preview img { width: min(100%, 220px); max-height: 385px; object-fit: contain; }
+.pagina-tema .avatar-preview svg { width: min(100%, 240px); max-height: 385px; }
+.pagina-tema .avatar-preview__badge { padding: 6px 12px; border: 1px solid rgba(230,180,201,.5); border-radius: 99px; background: rgba(255,255,255,.7); color: var(--v-glass-wine); font-size: .78rem; font-weight: 900; }
+.pagina-tema .avatar-personalizar-toggle { min-height: 42px; padding: 9px 15px; border: 0; border-radius: 999px; background: linear-gradient(125deg,#ed85aa,#c43a77); color: #fff; font: 800 .86rem "Nunito Sans", sans-serif; cursor: pointer; }
+.pagina-tema .avatar-personalizar-toggle--secondary { border: 1px solid var(--v-glass-line); background: rgba(255,255,255,.8); color: var(--v-glass-wine); }
+.pagina-tema .armario-roupas { gap: 10px; }
+.pagina-tema .roupa-item { border-radius: 15px; background: rgba(255,255,255,.78); }
+.pagina-tema .alerta-medico { border: 1px solid rgba(236,197,137,.7); border-radius: 20px; background: rgba(255,246,220,.78); backdrop-filter: blur(14px); }
+.pagina-tema .destaque-sus { border: 1px solid rgba(230,183,203,.7); border-radius: 20px; background: rgba(255,239,246,.82); }
+.pagina-tema .destaque-sus h3 { color: var(--v-glass-wine); }
+.pagina-tema .modal { background: rgba(89,34,61,.72); backdrop-filter: blur(12px); }
+.pagina-tema .modal-conteudo { border: 1px solid rgba(255,255,255,.6); border-radius: 20px; box-shadow: 0 20px 55px rgba(65,22,45,.25); }
+.pagina-tema .rodape-tema { padding: 26px 18px 110px; text-align: center; color: var(--v-glass-muted); }
+
+/* Relatórios: mesma linguagem visual e navegação de aplicativo */
+.velary-report-page .report-shell { width: min(100% - 28px, 880px); margin: 1.4rem auto 6rem; }
+.velary-report-page .report-intro h1,
+.velary-report-page .report-doc-header h2,
+.velary-report-page .section-heading h3,
+.velary-report-page .consultation-notes h3 { color: var(--v-glass-wine); }
+.velary-report-page .filter-card,
+.velary-report-page .report-document { background: rgba(255,255,255,.72) !important; }
+.velary-report-page .metric-card { border: 1px solid rgba(230,180,201,.56); border-radius: 20px; background: linear-gradient(145deg,rgba(255,255,255,.91),rgba(255,238,246,.78)); }
+.velary-report-page .report-table th { background: rgba(255,235,243,.8); }
+.velary-report-page .chart-track { background: rgba(245,220,231,.8); }
+
+/* Navegação inferior fixa: mobile-first, vidro claro */
+.velary-mobile-nav,
+.mobile-bottom-nav {
+  display: none;
+}
+
+@media (max-width: 980px) {
+  .pagina-inicial-velary .cabecalho-interno { gap: 10px; }
+  .pagina-inicial-velary .menu { order: initial; width: auto; padding-top: 0; border-top: 0; }
+  .pagina-inicial-velary .menu > li > a,
+  .pagina-inicial-velary .menu-dropdown__toggle { padding-inline: 8px; font-size: .78rem; }
+  .pagina-inicial-velary .logo-wordmark { font-size: 1.75rem; }
+}
+@media (max-width: 760px) {
+  body.pagina-inicial-velary,
+  body.acompanhamento,
+  body.pagina-tema,
+  body.velary-report-page { padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
+  .selo-conectado { display: none !important; }
+  .pagina-inicial-velary .cabecalho-interno {
+    width: calc(100% - 24px);
+    min-height: 64px;
+    gap: 8px;
+  }
+  .pagina-inicial-velary .velary-primary-nav,
+  .pagina-inicial-velary .velary-header-cta { display: none; }
+  .pagina-inicial-velary .logo-wordmark { font-size: 1.7rem; }
+  .pagina-inicial-velary .logo-perfil-grupo { gap: 7px; }
+  .pagina-inicial-velary .logo-perfil-grupo .botao-menu { min-height: 38px; padding: 7px 11px; font-size: .73rem; }
+  .pagina-inicial-velary .hero { padding: 14px 0 20px; }
+  .pagina-inicial-velary .hero-painel { grid-template-columns: 1fr; gap: 5px; padding: 20px 18px 13px; border-radius: 25px; }
+  .pagina-inicial-velary .hero h1 { max-width: 100%; font-size: clamp(2rem, 9vw, 2.75rem); line-height: 1.06; }
+  .pagina-inicial-velary .hero-descricao { font-size: .95rem; line-height: 1.5; }
+  .pagina-inicial-velary .hero-acoes { display: grid; grid-template-columns: 1fr; gap: 9px; }
+  .pagina-inicial-velary .hero-acoes a { width: 100%; min-height: 46px; }
+  .pagina-inicial-velary .hero-illustration { min-height: 190px; margin-top: -5px; }
+  .pagina-inicial-velary .hero-illustration img { width: min(48%, 180px); height: 225px; }
+  .pagina-inicial-velary .hero-illustration::before { width: 170px; }
+  .pagina-inicial-velary .hero-glass-note { right: 4px; bottom: 2px; padding: 8px 11px; font-size: .8rem; }
+  .pagina-inicial-velary .hero-glass-note small { font-size: .68rem; }
+  .pagina-inicial-velary .jornada-velary { padding: 10px 0 24px; }
+  .pagina-inicial-velary .jornada-painel { padding: 16px; border-radius: 24px; }
+  .pagina-inicial-velary .jornada-topo { align-items: flex-start; gap: 12px; margin-bottom: 15px; }
+  .pagina-inicial-velary .jornada-topo h2 { font-size: 1.85rem; line-height: 1.1; }
+  .pagina-inicial-velary .jornada-acoes { grid-template-columns: 1fr 1fr; gap: 9px; }
+  .pagina-inicial-velary .jornada-acao { min-height: 128px; padding: 13px; border-radius: 18px; }
+  .pagina-inicial-velary .jornada-acao strong { font-size: .92rem; line-height: 1.25; }
+  .pagina-inicial-velary .jornada-acao span:last-child { font-size: .74rem; line-height: 1.35; }
+  .pagina-inicial-velary .jornada-icone { font-size: 1.35rem; }
+  .pagina-inicial-velary .temas-essenciais { grid-template-columns: 1fr 1fr; gap: 9px; }
+  .pagina-inicial-velary .tema-essencial { padding: 12px; border-radius: 16px; }
+  .pagina-inicial-velary .tema-essencial strong { font-size: .86rem; }
+  .pagina-inicial-velary .tema-essencial span { font-size: .72rem; line-height: 1.35; }
+  .pagina-inicial-velary .container { width: calc(100% - 24px); }
+  .acompanhamento .barra-app { min-height: 60px; padding: 8px 13px; align-items: center; flex-direction: row; }
+  .acompanhamento .barra-app nav,
+  .pagina-tema .tema-nav,
+  .velary-report-page .report-header nav { display: none; }
+  .acompanhamento .marca-perfil { gap: 8px; }
+  .acompanhamento .marca { font-size: 1.7rem; }
+  .acompanhamento .marca-perfil > a:last-child { font-size: .78rem; }
+  .acompanhamento .conteudo-app { width: calc(100% - 22px); margin: 12px auto 4rem; }
+  .acompanhamento .cabecalho-app { grid-template-columns: minmax(0,1fr) 90px; gap: 4px; padding: 15px; border-radius: 23px !important; }
+  .acompanhamento .cabecalho-app h1 { font-size: clamp(1.9rem, 8vw, 2.45rem); }
+  .acompanhamento .cabecalho-app__avatar { max-height: 145px; }
+  .acompanhamento .duas-colunas { grid-template-columns: 1fr; gap: 11px; margin: 11px 0; }
+  .acompanhamento .painel { padding: 16px; border-radius: 22px !important; }
+  .acompanhamento .painel h2 { font-size: 1.5rem; }
+  .acompanhamento .acoes-conta { gap: 8px; }
+  .acompanhamento .lista-registros li { flex-direction: row; align-items: center; }
+  .pagina-tema .tema-cabecalho { min-height: 60px; padding: 7px 12px; }
+  .pagina-tema .tema-cabecalho-interno { min-height: 46px; }
+  .pagina-tema .tema-marca { font-size: 1.6rem; }
+  .pagina-tema .container { width: calc(100% - 22px); }
+  .pagina-tema .hero-banner { grid-template-columns: 1fr 112px; gap: 8px; padding: 16px; margin: 12px auto 14px; border-radius: 23px !important; }
+  .pagina-tema .hero-banner h1 { font-size: 1.72rem; }
+  .pagina-tema .hero-banner p { font-size: .82rem; line-height: 1.42; }
+  .pagina-tema .hero-img { max-height: 175px; }
+  .pagina-tema .interativo-grid,
+  .pagina-tema .grid-dicas { grid-template-columns: 1fr; gap: 11px; }
+  .pagina-tema .card-ferramenta,
+  .pagina-tema .secao-guia,
+  .pagina-tema .card-dica { border-radius: 21px !important; padding: 15px; }
+  .pagina-tema .secao-guia h2 { font-size: 1.55rem; }
+  .pagina-tema .card-dica img { max-height: 255px; }
+  .pagina-tema .avatar-layout { grid-template-columns: 1fr; gap: 13px; }
+  .pagina-tema .avatar-preview { width: 100%; max-width: 300px; justify-self: center; }
+  .pagina-tema .grade-controles-avatar { grid-template-columns: 1fr 1fr; gap: 9px; }
+  .pagina-tema .armario-roupas { grid-template-columns: 1fr 1fr; }
+  .pagina-tema .jogo-opcoes { grid-template-columns: 1fr 1fr; }
+  .velary-report-page .report-header { min-height: 58px; padding: 7px 12px; }
+  .velary-report-page .report-shell { width: calc(100% - 22px); margin: 13px auto 5rem; }
+  .velary-report-page .report-intro h1 { font-size: 2rem; }
+  .velary-report-page .filter-form { grid-template-columns: 1fr; }
+  .velary-report-page .report-document { padding: 15px; border-radius: 22px !important; }
+  .velary-report-page .metrics-grid { grid-template-columns: repeat(3, minmax(0,1fr)); gap: 7px; }
+  .velary-report-page .metric-card { min-width: 0; padding: 10px 8px; border-radius: 16px; }
+  .velary-report-page .metric-card strong { font-size: 1.5rem; }
+  .velary-report-page .metric-card span,
+  .velary-report-page .metric-card small { font-size: .68rem; }
+  .velary-report-page .report-actions { padding-bottom: 1rem; }
+  .velary-mobile-nav,
+  .velary-report-page .mobile-bottom-nav {
+    position: fixed;
+    z-index: 250;
+    left: 10px;
+    right: 10px;
+    bottom: max(9px, env(safe-area-inset-bottom));
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0,1fr));
+    align-items: center;
+    gap: 2px;
+    min-height: 66px;
+    padding: 7px 5px;
+    border: 1px solid rgba(255,255,255,.86);
+    border-radius: 23px;
+    background: rgba(255, 250, 253, .78);
+    box-shadow: 0 13px 38px rgba(109, 39, 72, .16), inset 0 1px 0 rgba(255,255,255,.92);
+    backdrop-filter: blur(24px) saturate(165%);
+    -webkit-backdrop-filter: blur(24px) saturate(165%);
+  }
+  .velary-mobile-nav a,
+  .velary-report-page .mobile-bottom-nav a {
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    gap: 1px;
+    min-width: 0;
+    min-height: 48px;
+    padding: 4px 2px;
+    border-radius: 16px;
+    color: #876276;
+    font-size: .65rem;
+    font-weight: 800;
+    line-height: 1.1;
+    text-decoration: none;
+  }
+  .velary-mobile-nav a span,
+  .velary-report-page .mobile-bottom-nav a span { font-size: 1.3rem; line-height: 1.1; }
+  .velary-mobile-nav a small,
+  .velary-report-page .mobile-bottom-nav a small { font: 800 .62rem "Nunito Sans", sans-serif; }
+  .velary-mobile-nav a.is-active,
+  .velary-report-page .mobile-bottom-nav a.active {
+    background: linear-gradient(145deg, rgba(255,225,237,.96), rgba(255,242,248,.8));
+    color: #a42d60;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.9), 0 4px 12px rgba(180,63,111,.08);
+  }
+}
+@media (max-width: 390px) {
+  .pagina-tema .hero-banner { grid-template-columns: 1fr 88px; }
+  .pagina-tema .hero-banner h1 { font-size: 1.48rem; }
+  .pagina-tema .grade-controles-avatar { grid-template-columns: 1fr; }
+  .pagina-tema .jogo-opcoes { grid-template-columns: 1fr; }
+  .velary-report-page .metrics-grid { gap: 5px; }
+  .velary-report-page .metric-card { padding: 8px 5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}

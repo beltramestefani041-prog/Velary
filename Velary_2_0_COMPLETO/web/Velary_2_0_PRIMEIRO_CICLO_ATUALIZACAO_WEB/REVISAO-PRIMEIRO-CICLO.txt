@@ -1,0 +1,32 @@
+VELARY 2.0 — REVISÃO DO MÓDULO PRIMEIRO CICLO
+
+Atualização: 27/11/2026
+
+Identidade: glassmorphism claro; rosa blush, malva, vinho e creme; mobile-first; avatar original cozy.
+
+Incluído nesta fase:
+- Página Meu Primeiro Ciclo redesenhada para celular.
+- Slides educativos sobre puberdade, menstruação, variação do ciclo e sinais de alerta.
+- Anatomia do sistema reprodutor, posições e variações uterinas.
+- Comparação de produtos menstruais, higiene e descarte.
+- Velary Play: quiz Mitos e Verdades e missão Descarte Certo.
+- Avatar e recompensas locais no navegador.
+- Placar privado, sem exposição pública de menores.
+- Orientações práticas para UBS, Meu SUS Digital e Programa Dignidade Menstrual.
+- Guia de como pedir apoio a uma pessoa de confiança.
+
+Não incluído ainda:
+- Chat em tempo real com cuidadoras ou responsáveis.
+- Conta e painel de cuidador com permissões de dados.
+- Ranking sincronizado entre contas.
+- Sincronização do avatar e progresso do jogo pelo banco.
+- Integração do jogo com XP persistente no MySQL.
+
+Validações técnicas locais do pacote:
+- 33 arquivos PHP: sintaxe aprovada.
+- JavaScript da página: sintaxe aprovada.
+- 15 SVGs: XML válido.
+- Referências locais de imagens da página: sem arquivos ausentes.
+- Nenhuma migração SQL necessária nesta atualização.
+
+Importante: manter web/config/database.local.php já existente no computador. Ele não é incluído no pacote.

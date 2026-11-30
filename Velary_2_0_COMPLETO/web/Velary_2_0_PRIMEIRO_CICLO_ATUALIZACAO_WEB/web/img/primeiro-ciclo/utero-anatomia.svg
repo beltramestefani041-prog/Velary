@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-labelledby="t d">
+<title id="t">Ilustração educativa do útero e órgãos reprodutivos</title><desc id="d">Diagrama simplificado com útero, tubas uterinas e ovários.</desc>
+<defs><linearGradient id="u" x2="0" y2="1"><stop stop-color="#f9b7ce"/><stop offset="1" stop-color="#df6e9b"/></linearGradient><linearGradient id="e" x2="0" y2="1"><stop stop-color="#fff5f9"/><stop offset="1" stop-color="#f8cfdf"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#b35b83" flood-opacity=".16"/></filter></defs>
+<ellipse cx="260" cy="210" rx="215" ry="185" fill="#fff7fb"/>
+<g filter="url(#s)" stroke="#92375f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M237 155 C205 112 159 107 116 135 C87 155 77 190 64 201" fill="none" stroke="#d96f9a" stroke-width="18"/>
+<path d="M283 155 C315 112 361 107 404 135 C433 155 443 190 456 201" fill="none" stroke="#d96f9a" stroke-width="18"/>
+<path d="M106 190 C92 173 80 160 64 158 M414 190 C428 173 440 160 456 158" fill="none" stroke="#d96f9a" stroke-width="9"/>
+<ellipse cx="72" cy="218" rx="38" ry="27" fill="#f3aac5"/><ellipse cx="448" cy="218" rx="38" ry="27" fill="#f3aac5"/>
+<path d="M260 139 C225 139 196 167 195 208 C194 262 225 294 260 310 C295 294 326 262 325 208 C324 167 295 139 260 139Z" fill="url(#u)"/>
+<path d="M229 183 C217 210 225 253 260 272 C295 253 303 210 291 183 C278 194 242 194 229 183Z" fill="url(#e)" stroke="#bd4f7d" stroke-width="6"/>
+<path d="M260 310 L260 352" stroke="#92375f" stroke-width="25"/>
+<path d="M242 352 Q260 369 278 352" fill="none" stroke="#92375f" stroke-width="12"/>
+</g>
+<g fill="#7a2b50" font-family="Nunito Sans,Arial,sans-serif" font-weight="700" font-size="17">
+<text x="260" y="51" text-anchor="middle">Sistema reprodutor</text>
+<text x="72" y="274" text-anchor="middle" font-size="14">Ovário</text>
+<text x="448" y="274" text-anchor="middle" font-size="14">Ovário</text>
+<text x="260" y="393" text-anchor="middle" font-size="14">Colo do útero</text>
+</g>
+</svg>

@@ -1,0 +1,2 @@
+/* Base responsiva para os módulos educativos entregues neste pacote. */
+body{margin:0;background:#fff8fb;color:#493842;font-family:"Nunito Sans",system-ui,sans-serif;line-height:1.65}main{max-width:1120px;margin-inline:auto;padding:clamp(1rem,3vw,2rem)}h1,h2,h3{color:#71324f}h1,h2{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.12}section,article,.card,.painel{min-width:0}img{max-width:100%;height:auto}a{color:#a92059}button{cursor:pointer}input,select,textarea{max-width:100%}

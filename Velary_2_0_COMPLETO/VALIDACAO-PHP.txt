@@ -1,0 +1,30 @@
+No syntax errors detected in /mnt/data/Velary_2_0/web/gestacao.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/saude-integral.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/acompanhamento.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/perfil.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/sop.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/premium.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/tentantes.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/noticias.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/home.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/assistente.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/cadastro.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/vida-sexual.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/sair.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/privacidade.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/menopausa.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/endometriose.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/atendimento.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/index.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/config/database.local.example.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/config/database.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/primeiro-ciclo.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/includes/app.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/videos.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/maturidade.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/temas.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/saude.php
+No syntax errors detected in /mnt/data/Velary_2_0/web/teste_conexao.php
+
+Resultado: todos os arquivos PHP passaram na verificação de sintaxe.
+Observação: o ambiente de validação não possui driver PDO MySQL; a conexão real deve ser testada no XAMPP local.

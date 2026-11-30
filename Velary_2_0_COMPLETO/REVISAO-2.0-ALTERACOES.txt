@@ -1,0 +1,28 @@
+VELARY 2.0 — CONTEÚDO E FUNCIONALIDADES DESTA ENTREGA
+
+1. Cadastro e conta
+- Cadastro com nome, e-mail, data de nascimento opcional, fase de vida, senha e confirmação.
+- Senha com password_hash/bcrypt e verificação com password_verify.
+- Perfil e conta criados em transação; sessões protegidas, CSRF e consultas preparadas.
+
+2. Experiência educativa
+- Perfil primeira menstruação mantém acesso a artigos, vídeos educativos, anatomia básica e serviços de saúde.
+- Áreas especializadas continuam protegidas no servidor, inclusive por acesso direto à URL.
+- Nova página Conheça seu corpo com slides de anatomia, posição uterina e variações do formato do útero.
+- Nova página Prevenção com vacina HPV, rastreamento do colo do útero e orientação sobre saúde das mamas, com fontes oficiais.
+
+3. Gestação e parceiro(a)
+- Acompanhamento pela DUM, cálculo estimado de idade gestacional e DPP, com slider visual de semanas e comparações aproximadas conforme a Caderneta Brasileira da Gestante.
+- Agenda de consultas e exames ligada à conta autenticada.
+- Convite de parceria por e-mail, aceite pelo titular da conta convidada e revogação.
+- Somente agendamentos marcados pela gestante podem ser compartilhados; diário, ciclo e sintomas não são compartilhados.
+
+4. Banco
+- Migração aditiva única em database/00_PREPARAR_BANCO_VELARY_2_0.sql.
+- Não remove nem recria tabelas existentes; não altera os três registros antigos de ciclo/sintomas.
+- A estrutura de acompanhamento já tinha Chave e FKs; não reexecutar a migração antiga de ownership.
+
+5. Validação feita neste ambiente
+- PHP: validação sintática de todos os arquivos será registrada após o teste final.
+- Java original é mantido no pacote.
+- A conexão real ao MySQL local e persistência cruzada ainda dependem da execução no computador Windows da estudante; não foram simuladas.

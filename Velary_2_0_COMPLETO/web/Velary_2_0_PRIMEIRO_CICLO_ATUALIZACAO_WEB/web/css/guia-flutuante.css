@@ -1,0 +1,2 @@
+/* Mantém flutuantes dentro da viewport em telas pequenas. */
+.guia-flutuante,.botao-flutuante{max-width:calc(100vw - 2rem)}

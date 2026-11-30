@@ -1,0 +1,55 @@
+/* Abertura oficial do Velary: flor, espiral e wordmark em rosa claro. */
+.velary-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background:
+    radial-gradient(circle at 50% 44%, rgba(255,255,255,.96), rgba(255,239,246,.95) 43%, rgba(250,215,230,.98) 100%);
+  color: #742442;
+  opacity: 0;
+  transform: scale(1.025);
+  transition: opacity .55s ease, transform .75s cubic-bezier(.2,.7,.2,1);
+}
+.velary-intro[open], .velary-intro:not([hidden]) { display: block; }
+.velary-intro::backdrop { background: rgba(255,244,249,.94); backdrop-filter: blur(16px); }
+.velary-intro.is-open { opacity: 1; transform: scale(1); }
+.velary-intro.is-leaving { opacity: 0; transform: scale(1.035); }
+.velary-intro__stage { display: grid; place-items: center; width: 100%; height: 100%; min-height: 100svh; padding: 24px; }
+.velary-intro__brand-art { display: grid; justify-items: center; gap: 8px; text-align: center; }
+.velary-intro__flower { display: block; width: clamp(130px, 28vw, 220px); height: auto; overflow: visible; filter: drop-shadow(0 18px 26px rgba(173,48,100,.2)); }
+.velary-flower-petals { transform-origin: 90px 90px; transform: scale(.26) rotate(-35deg); opacity: .2; }
+.velary-intro.is-open .velary-flower-petals { animation: velary-bloom 1.45s cubic-bezier(.17,.67,.25,1.2) forwards; }
+.velary-intro__flower circle { transform-origin: 90px 90px; opacity: 0; }
+.velary-intro.is-open .velary-intro__flower circle { animation: velary-core 1.1s .65s ease forwards; }
+.velary-intro__wordmark { margin-top: -3px; color: #752542; font: 700 clamp(3rem, 10vw, 5.6rem)/.95 "Playfair Display", "Cormorant Garamond", Georgia, serif; letter-spacing: .04em; opacity: 0; transform: translateY(18px); }
+.velary-intro.is-open .velary-intro__wordmark { animation: velary-wordmark .8s 1.0s ease forwards; }
+.velary-intro__tagline { color: #8d526d; font: 600 clamp(.75rem, 2.2vw, 1rem) "Nunito Sans", sans-serif; letter-spacing: .08em; opacity: 0; transform: translateY(10px); }
+.velary-intro.is-open .velary-intro__tagline { animation: velary-wordmark .7s 1.35s ease forwards; }
+.velary-intro__skip { position: absolute; top: max(16px, env(safe-area-inset-top)); right: max(16px, env(safe-area-inset-right)); z-index: 2; min-height: 42px; padding: 9px 16px; border: 1px solid rgba(178,91,130,.3); border-radius: 999px; background: rgba(255,255,255,.7); color: #7c3454; font: 800 .82rem "Nunito Sans", sans-serif; box-shadow: 0 6px 18px rgba(129,52,84,.08); backdrop-filter: blur(12px); cursor: pointer; }
+.velary-intro__skip:hover { background: #fff; }
+.velary-intro__art { width: min(94vw, 900px); max-height: 90svh; }
+.velary-intro__petal { transform-box: fill-box; transform-origin: center; opacity: .15; }
+.velary-intro.is-open .velary-intro__petal { animation: velary-petal-open .9s cubic-bezier(.2,.75,.2,1) forwards; }
+.velary-intro__core, .velary-intro__stem, .velary-intro__arm, .velary-intro__wordmark, .velary-intro__rule, .velary-intro__heart, .velary-intro__tagline { opacity: 0; }
+.velary-intro.is-open .velary-intro__core { animation: velary-wordmark .6s .45s ease forwards; }
+.velary-intro.is-open .velary-intro__stem,
+.velary-intro.is-open .velary-intro__arm { animation: velary-wordmark .7s .6s ease forwards; }
+.velary-intro.is-open .velary-intro__art .velary-intro__wordmark { animation: velary-wordmark .7s .9s ease forwards; }
+.velary-intro.is-open .velary-intro__rule,
+.velary-intro.is-open .velary-intro__heart { animation: velary-wordmark .6s 1.2s ease forwards; }
+.velary-intro.is-open .velary-intro__art .velary-intro__tagline { animation: velary-wordmark .6s 1.35s ease forwards; }
+.velary-intro__sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@keyframes velary-bloom { 0% { transform: scale(.22) rotate(-38deg); opacity: .2; } 65% { transform: scale(1.08) rotate(8deg); opacity: 1; } 100% { transform: scale(1) rotate(0); opacity: 1; } }
+@keyframes velary-core { to { opacity: 1; } }
+@keyframes velary-wordmark { to { opacity: 1; transform: translateY(0); } }
+@keyframes velary-petal-open { 0% { transform: scale(.1) rotate(-18deg); opacity: 0; } 100% { transform: scale(1) rotate(0); opacity: 1; } }
+@media (max-width: 520px) { .velary-intro__stage { padding: 14px; } .velary-intro__flower { width: min(48vw, 175px); } .velary-intro__wordmark { font-size: clamp(2.8rem, 16vw, 4rem); } }
+@media (prefers-reduced-motion: reduce) { .velary-intro, .velary-intro * { animation-duration: .01ms !important; transition-duration: .01ms !important; } }

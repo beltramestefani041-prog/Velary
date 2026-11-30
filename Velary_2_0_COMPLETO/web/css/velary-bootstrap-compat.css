@@ -1,0 +1,12 @@
+/* Camada local de compatibilidade: mantém o site utilizável mesmo sem o CDN do Bootstrap. */
+*,*::before,*::after{box-sizing:border-box}
+img,svg,video{max-width:100%;height:auto}
+button,input,select,textarea{font:inherit}
+button,a{touch-action:manipulation}
+[hidden]{display:none!important}
+.container{width:min(100% - 2rem,1140px);margin-inline:auto}
+.row{display:flex;flex-wrap:wrap;gap:1rem}
+.col,.col-md-6,.col-lg-4{flex:1 1 240px;min-width:0}
+.form-control,.form-select{display:block;width:100%;padding:.72rem .9rem;border:1px solid #e8c6d4;border-radius:12px;background:#fff;color:#43313b}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:.65rem 1rem;border:1px solid transparent;border-radius:999px;text-decoration:none;cursor:pointer}
+.btn-primary{background:#c84f83;color:#fff}.btn-outline-secondary{border-color:#d9b9c8;color:#704b5c;background:#fff}

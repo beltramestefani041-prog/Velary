@@ -1,0 +1,2 @@
+/* Ajustes exclusivos do acesso; identidade rosa/malva original do Velary. */
+.pagina-cadastro{display:flex;align-items:flex-start;justify-content:center;padding:1px 0 3rem}.pagina-cadastro .auth-card{max-width:650px}.pagina-cadastro .formulario{gap:.65rem}.pagina-cadastro .formulario label{margin-top:.3rem}.pagina-cadastro .formulario .botao{width:100%}.pagina-cadastro .login-emblema{filter:drop-shadow(0 8px 12px rgba(169,32,89,.12))}

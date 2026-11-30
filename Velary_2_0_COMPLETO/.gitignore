@@ -1,0 +1,6 @@
+/web/config/database.local.php
+/web/uploads/perfis/*
+!/web/uploads/perfis/.htaccess
+/velary-java-integrado/target/
+.idea/
+*.iml
